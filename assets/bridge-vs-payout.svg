@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="1120" height="640" fill="#f7f5f0"/>
+  <text x="48" y="56" font-size="28" font-weight="600" fill="#191a17">Bridge vs. pool payout</text>
+  <text x="48" y="88" font-size="16" fill="#55564f">Both move ETH across chains. Only one leaves a bridge record.</text>
+
+  <rect x="48" y="116" width="1024" height="220" rx="12" fill="#ffffff" stroke="#e4e0d6"/>
+  <text x="72" y="150" font-size="11.5" letter-spacing="1.2" font-weight="600" fill="#b8452e">BRIDGE</text>
+  <text x="150" y="150" font-size="12" fill="#686a62">deposit and mint, linked</text>
+
+  <rect x="80" y="170" width="280" height="96" rx="8" fill="#f7f5f0" stroke="#e4e0d6"/>
+  <text x="100" y="200" font-size="16" font-weight="600" fill="#191a17">You</text>
+  <text x="100" y="224" font-size="13.5" fill="#55564f">1 ETH on Chain A</text>
+
+  <rect x="420" y="170" width="280" height="96" rx="8" fill="#f7f5f0" stroke="#e4e0d6"/>
+  <text x="440" y="200" font-size="16" font-weight="600" fill="#191a17">Bridge contract</text>
+  <text x="440" y="224" font-size="13.5" fill="#55564f">ETH locked as collateral</text>
+
+  <rect x="760" y="170" width="280" height="96" rx="8" fill="#f7f5f0" stroke="#e4e0d6"/>
+  <text x="780" y="200" font-size="16" font-weight="600" fill="#191a17">Chain B</text>
+  <text x="780" y="224" font-size="13.5" fill="#55564f">a receipt is minted to you</text>
+
+  <line x1="360" y1="218" x2="414" y2="218" stroke="#b8452e" stroke-width="1.5"/>
+  <path d="M414 218 l-7 -4 v8 z" fill="#b8452e"/>
+  <line x1="700" y1="218" x2="754" y2="218" stroke="#b8452e" stroke-width="1.5"/>
+  <path d="M754 218 l-7 -4 v8 z" fill="#b8452e"/>
+
+  <text x="80" y="306" font-size="14.5" fill="#191a17">The deposit and the mint are two records of one transfer. The bridge is the thread between them.</text>
+
+  <rect x="48" y="356" width="1024" height="220" rx="12" fill="#ffffff" stroke="#e4e0d6"/>
+  <text x="72" y="390" font-size="11.5" letter-spacing="1.2" font-weight="600" fill="#2f7d55">POOL PAYOUT</text>
+  <text x="180" y="390" font-size="12" fill="#686a62">two transfers, no mint between them</text>
+
+  <rect x="80" y="410" width="280" height="96" rx="8" fill="#f7f5f0" stroke="#e4e0d6"/>
+  <text x="100" y="440" font-size="16" font-weight="600" fill="#191a17">You</text>
+  <text x="100" y="464" font-size="13.5" fill="#55564f">1 ETH to a one-time address</text>
+
+  <rect x="420" y="410" width="280" height="96" rx="8" fill="#f1eee6" stroke="#cfcabc" stroke-dasharray="6 5"/>
+  <text x="440" y="440" font-size="16" font-weight="600" fill="#191a17">Nothing in between</text>
+  <text x="440" y="464" font-size="13.5" fill="#55564f">no bridge contract, no mint</text>
+  <text x="440" y="484" font-size="13.5" fill="#55564f">no wrapped token</text>
+
+  <rect x="760" y="410" width="280" height="96" rx="8" fill="#f7f5f0" stroke="#e4e0d6"/>
+  <text x="780" y="440" font-size="16" font-weight="600" fill="#191a17">Chain B</text>
+  <text x="780" y="464" font-size="13.5" fill="#55564f">the pool pays native ETH</text>
+
+  <line x1="360" y1="458" x2="414" y2="458" stroke="#cfcabc" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M414 458 l-7 -4 v8 z" fill="#cfcabc"/>
+  <line x1="700" y1="458" x2="754" y2="458" stroke="#cfcabc" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M754 458 l-7 -4 v8 z" fill="#cfcabc"/>
+
+  <text x="80" y="546" font-size="14.5" fill="#191a17">The chain shows a deposit and a payout. It shows no bridge contract holding one end to the other.</text>
+
+  <text x="48" y="612" font-size="13" fill="#686a62">A bridge connects the ends. A pool payout does not.</text>
+</svg>

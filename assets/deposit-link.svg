@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="1120" height="500" fill="#f7f5f0"/>
+  <text x="48" y="60" font-size="28" font-weight="600" fill="#191a17">What the chain records after a mix</text>
+  <text x="48" y="92" font-size="16" fill="#55564f">The deposit and the payout are public. The transaction between them is not.</text>
+
+  <rect x="48" y="132" width="312" height="196" rx="10" fill="#ffffff" stroke="#e4e0d6"/>
+  <text x="72" y="168" font-size="11.5" letter-spacing="1.2" font-weight="600" fill="#2f7d55">VISIBLE ON-CHAIN</text>
+  <text x="72" y="200" font-size="20" font-weight="600" fill="#191a17">Deposit</text>
+  <text x="72" y="238" font-size="14.5" fill="#55564f">1.5 ETH sent from address A</text>
+  <text x="72" y="262" font-size="14.5" fill="#55564f">to a one-time address X</text>
+  <text x="72" y="302" font-size="13" fill="#686a62">amount · time · gas</text>
+
+  <rect x="404" y="132" width="312" height="196" rx="10" fill="#f1eee6" stroke="#cfcabc" stroke-dasharray="6 5"/>
+  <text x="428" y="168" font-size="11.5" letter-spacing="1.2" font-weight="600" fill="#2e5f8a">THE MIXER LAYER</text>
+  <text x="428" y="200" font-size="20" font-weight="600" fill="#191a17">Settlement batch</text>
+  <text x="428" y="238" font-size="14.5" fill="#55564f">Your ETH joins other deposits.</text>
+  <text x="428" y="262" font-size="14.5" fill="#55564f">The payout leaves from a separate pool.</text>
+  <text x="428" y="286" font-size="14.5" fill="#55564f">The chain records nothing between them.</text>
+  <text x="428" y="316" font-size="13" fill="#686a62">no deposit-to-payout map</text>
+
+  <rect x="760" y="132" width="312" height="196" rx="10" fill="#ffffff" stroke="#e4e0d6"/>
+  <text x="784" y="168" font-size="11.5" letter-spacing="1.2" font-weight="600" fill="#2f7d55">VISIBLE ON-CHAIN</text>
+  <text x="784" y="200" font-size="20" font-weight="600" fill="#191a17">Payout</text>
+  <text x="784" y="238" font-size="14.5" fill="#55564f">ETH arrives from the pool</text>
+  <text x="784" y="262" font-size="14.5" fill="#55564f">to payout address Y</text>
+  <text x="784" y="302" font-size="13" fill="#686a62">amount · time · gas</text>
+
+  <line x1="360" y1="230" x2="398" y2="230" stroke="#cfcabc" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M398 230 l-7 -4 v8 z" fill="#cfcabc"/>
+  <line x1="716" y1="230" x2="754" y2="230" stroke="#cfcabc" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M754 230 l-7 -4 v8 z" fill="#cfcabc"/>
+
+  <line x1="48" y1="372" x2="1072" y2="372" stroke="#e4e0d6"/>
+
+  <rect x="48" y="400" width="10" height="10" rx="2" fill="#2f7d55"/>
+  <text x="70" y="410" font-size="15" fill="#191a17">In the public record: amounts, timing, addresses, gas.</text>
+
+  <rect x="48" y="432" width="10" height="10" rx="2" fill="#b8452e"/>
+  <text x="70" y="442" font-size="15" fill="#191a17">Not in the public record: which payout belongs to address A.</text>
+
+  <text x="48" y="480" font-size="13" fill="#686a62">No transaction connects X to Y. That absence is the product.</text>
+</svg>
