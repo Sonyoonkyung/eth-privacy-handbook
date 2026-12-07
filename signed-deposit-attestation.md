@@ -96,7 +96,7 @@ The order page keeps the attestation link, and the order link is the handle for 
 No. It means one specific claim is checkable: this address and these terms were issued by that key and have not changed. The table above lists what stays outside the signature, and solvency and honesty are at the top of the list.
 
 **Can I verify without using the site's verifier?**
-Yes. Fetch the key list, canonicalize the payload with any RFC 8785 implementation, and verify the Ed25519 signature with any library. The site's verifier exists so that the check does not require writing code.
+Yes. Fetch the key list, canonicalize the payload with any RFC 8785 implementation, and verify the Ed25519 signature with any library. The site's verifier exists so that the check does not require writing code. The [verify.mjs](verify.mjs) file in this repository is a working reference implementation: a single Node.js file, no dependencies, that fetches the published key list and reports either valid or the reason the check failed.
 
 ## The decision rule
 
