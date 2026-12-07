@@ -16,6 +16,8 @@ The code was never deleted, and nobody controls it. Front-ends come and go; on D
 
 The search results show the confusion. On the same day, the first Google result for "is tornado cash still working" was a TRM Labs post stating the March 2025 delisting, while a BeInCrypto list titled "Top 7 Tornado Cash Alternatives in 2026" still described the sanctions as current and cited the TORN token at "$3 as of mid-September 2023." A page can carry a 2026 date and 2023 facts. Check the facts.
 
+The queries behind this section ran on December 6, 2026, in the US English market and logged out, with Google served through Serper and Bing through SearchAPI.
+
 ## Four jobs, not one list
 
 "Alternative" hides four different jobs. Each one has a different trust model, and comparing them by list position is meaningless.
@@ -25,7 +27,7 @@ The search results show the confusion. On the same day, the first Google result 
 3. **Private payments.** Send dollars, not ETH, with a consumer app. Senddy, by its own description, is a USDC payments app on Base and not a Tornado clone.
 4. **Arbitrary native ETH, including cross-chain.** Move any amount within a range, pay out on the same network or another one, with the fee stated up front. This is the custodial pool model that ETHMixer runs.
 
-The first two are non-custodial and come with contract, relayer, or bridge risk. The last two custody funds at some point and come with operator risk. Neither set is "safer" in the abstract; they fail differently.
+The first two are non-custodial when they run as code: a smart-contract mixer keeps funds in a contract, and private DeFi keeps them in a protocol. Both stay exposed to contract, relayer, or bridge risk. The custodial variant of the first job, and the last two, custody funds at some point and come with operator risk. Neither set is "safer" in the abstract; they fail differently.
 
 ## The 2026 shortlist, by job
 

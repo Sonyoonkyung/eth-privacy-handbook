@@ -2,9 +2,13 @@
 
 If you want ETH that cannot be tied back to the address that sent it, you need a mixer that is actually running and an honest picture of what the chain still records. [ETHMixer](https://ethmixer.app/) is one service that moves ETH this way. The mechanics come first, so you can judge every mixer, including this one, by what it can prove.
 
+This handbook is maintained by ETHMixer itself. It documents one service and the category around it, so read it as first-party documentation, not a third-party review.
+
 ## The first page of Google is a museum
 
 On December 6, 2026, Google's top three results for "ethereum mixer" were a Reddit thread asking whether any ETH mixer actually works, the [privacy-ethereum/mixer repository](https://github.com/privacy-ethereum/mixer), which its owner archived on August 19, 2026, with a last commit dated May 10, 2021, and a [StackExchange question](https://ethereum.stackexchange.com/questions/2699/is-there-any-ether-mixer-tumbler-available) asked ten years and eight months ago. The [Chainalysis explainer on mixers and AML compliance](https://www.chainalysis.com/blog/crypto-mixers/), dated August 23, 2022, still held the first Google result for "how does an ethereum mixer work." On Bing, ethmix.to ranked first for "ethereum mixer no kyc" and second for "eth mixer" while serving a Namecheap domain-parking page when checked that day.
+
+Those checks were logged-out US English searches run on December 6, 2026; Google was queried through Serper's API, Bing through SearchAPI, and the pages themselves were fetched directly.
 
 That is the state of the category: useful history, dead code, parked domains, and AML commentary. Mixers die quietly. A service that worked in 2021 can be a parking page in 2026, and a research repo can outrank every live operator for years. Before you compare fees, check the date on what you are reading.
 

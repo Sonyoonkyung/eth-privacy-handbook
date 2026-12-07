@@ -17,6 +17,8 @@ Only two of the four are lists in any enforceable sense. A vendor score is an op
 
 The search results show the confusion. On December 6, 2026, the first Google result for "dirty eth" was a YouTube video, and most of Bing's top ten was token pages for something called DETH plus an ENS name. The term has no editorial definition to rank. The useful definitions live one level down, in "tainted coins" and "taint analysis", and those have their own problem: the same day, "crypto taint analysis" on Bing returned Qt's guide to taint analysis in software testing. The name is borrowed from program analysis, where it means tracking untrusted input through a system. Crypto taint does the same thing to money.
 
+Both checks were logged-out US English queries on December 6, 2026, with Serper answering for Google and SearchAPI for Bing.
+
 ## Taint is a calculation, not a ledger field
 
 A blockchain records transactions, not provenance with a moral tag. On an account-based chain like Ethereum, a wallet balance is one pooled number. Once stolen and clean funds land in the same address, nothing in the raw record says which part of the next transfer was which. Taint analysis fills the gap with an explicit accounting rule.

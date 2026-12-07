@@ -46,6 +46,8 @@ Others are stale or self-defeating:
 
 And the query itself is polluted. On December 6, 2026, Google's top ten for "ethereum mixer fees" included YCharts' average transaction fee, Etherscan's gas tracker, and gas explainers from ChangeNOW and Uniswap. Four of ten results answered "what does an Ethereum transaction cost," not "what does a mixer cost." Those are different questions with numbers that differ by an order of magnitude.
 
+The ranking and price checks in this section were run that day in logged-out US English: Google via Serper, Kagi via its own API, and vendor pages fetched directly.
+
 ## Cheap is a schedule, not a number
 
 A fee is not one variable. Four decide what you actually pay:

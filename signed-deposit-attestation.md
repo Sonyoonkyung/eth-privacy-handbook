@@ -14,6 +14,8 @@ Search for how to verify a crypto deposit address and you get three kinds of ans
 
 The first result on Google, Kagi and Bing for "how to verify a crypto deposit address" on December 6, 2026 was checkcryptoaddress.com, a syntax and reputation validator. Its own page carries the disclaimer that settles the category: the tool "will try to validate the syntax of your address and is unable to actually confirm if specific address exists or belongs to someone." The top answer to "how do I verify this address" says, in its own words, that it cannot.
 
+That observation came from logged-out US English searches on December 6, 2026: Google through Serper, Bing through SearchAPI, Kagi through its own API.
+
 What none of the three answers address is issuance: did the service I am about to pay actually issue this address, for this order, with these terms? That is the question a signed record answers.
 
 ## Two directions of proof
@@ -34,7 +36,7 @@ Character by character is still an eye test, against an attacker who optimizes f
 
 ## What the ETHMixer record contains
 
-Each deposit address comes with a small JSON document, typed `ETHMIXER-ATTESTATION-V1`, with three parts: a payload, a signature, and the algorithm. The payload is the interesting part. It carries the order id, the network, the deposit address, the amount, the payment window, and the time the address was recorded. Those fields sit inside the signed bytes, not in a database you have to trust.
+Each deposit address comes with a small JSON document, typed `ETHMIXER-ATTESTATION-V1`, with three parts: a payload, a signature, and the algorithm. The payload is the interesting part. It carries the order id, the network, the deposit address, the amount, the time the order was created, the payment window, and the time the address was recorded. Those fields sit inside the signed bytes, not in a database you have to trust.
 
 ![Diagram of attestation verification: order facts become a payload, the payload is signed with Ed25519 over canonical JSON, and a verifier checks the signature against published keys.](assets/attestation-flow.svg)
 

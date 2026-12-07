@@ -8,19 +8,19 @@ A bridge moves value by locking or burning it on the source chain and minting or
 
 For an L2 such as Base, OP Mainnet, or Arbitrum, the canonical bridge locks ETH on Ethereum and mints the same amount on the L2. The minted coin is native to the L2, but the bridge contract still holds the backing and still records the transfer. That record is the receipt, and it is the thing people mean when they say a bridged transfer can be followed.
 
-"Without a bridge" is therefore not one method. It is a claim about which hop disappears. A centralized exchange removes the bridge from your view and replaces it with its own ledger, which is a different record with different owners. A swap aggregator may hide a bridge inside its route. Only a payout from a pool's own inventory removes the bridge mint altogether.
+"Without a bridge" is therefore not one method. It is a claim about which hop disappears. A centralized exchange removes the bridge from your view and replaces it with its own ledger, which is a different record with different owners. A swap aggregator may hide a bridge inside its route. A payout from a pool's own inventory avoids both the bridge mint and the exchange ledger: the destination transfer pays native ETH the service already holds, and no public record ties it to your deposit.
 
 ## Three routes across chains
 
 | Route | What happens | What you trust | What stays on-chain |
 |---|---|---|---|
 | Canonical or third-party bridge | Lock or burn on one chain, mint or unlock on the other | The bridge contract, its validators, and its collateral | Deposit and mint, linked by the bridge |
-| Exchange or cross-chain swap | Deposit, trade internally, withdraw on another chain | The exchange's records and its identity checks | Two withdrawals that only the exchange can connect |
+| Exchange or cross-chain swap | Deposit, trade internally, withdraw on another chain | The exchange's records and its identity checks | A deposit and a withdrawal that only the exchange can connect |
 | Custodial cross-chain mixer | One deposit, payout from the service's own inventory | The operator, for the length of the order | Deposit and payout, with no mint between them |
 
 ![Diagram comparing a bridge, which locks ETH on one chain and mints a receipt on another, with a pool payout that sends two transfers with no bridge contract or mint between them.](assets/bridge-vs-payout.svg)
 
-The first two routes are what most "move ETH without a bridge" guides actually describe. They mean "without opening the official bridge UI," not "without a bridge receipt." The exchange route can sever the direct link, but the [2025 SoK survey of mixing techniques](https://arxiv.org/html/2504.20296v1) is blunt about the cost: anonymity in the centralized cross-chain model is limited by record-keeping and vulnerable to regulatory requests. The swap route is often a bridge with better marketing.
+The first two routes are what most "move ETH without a bridge" guides actually describe, and often that only means "without opening the official bridge UI": the swap route is frequently a bridge with better marketing, while the exchange severs the on-chain link by putting its own ledger and identity checks in the middle. The [2025 SoK survey of mixing techniques](https://arxiv.org/html/2504.20296v1) is blunt about what that costs: anonymity in the centralized cross-chain model is limited by record-keeping and vulnerable to regulatory requests.
 
 The third route is the one this article is about. The service takes your ETH on one chain and pays you from its own inventory on the destination chain. No wrapped token is minted, no bridge unlocks collateral, and no third contract sits between the deposit and the payout. You are trusting an operator instead of a bridge, which is a real trade, not a free upgrade.
 
@@ -70,7 +70,7 @@ No. A bridge locks or burns an asset and mints or unlocks a representation on th
 
 **Can I move ETH to Base without a bridge?**
 
-Yes. You can use a centralized exchange, a cross-chain swap, or a service that pays out on Base. The exchange and the swap replace the bridge with their own trust model; only the third route removes the bridge receipt entirely.
+Yes. You can use a centralized exchange, a cross-chain swap, or a service that pays out on Base. The exchange and the swap replace the bridge with their own trust model: a swap often routes through one anyway, and an exchange keeps a ledger that ties both ends to an account. The pool payout is the route that leaves neither a bridge artifact nor an account.
 
 **Does ETHMixer use wrapped ETH?**
 
@@ -82,6 +82,6 @@ ETHMixer does not: no account, email, KYC, or wallet connection. Other services 
 
 ## The decision rule
 
-Pick the route by what you are willing to trust and what you need to disappear. A bridge trusts code and collateral; an exchange trusts a company and its records; a custodial pool trusts an operator and shows you a quote, a signed address, and a status page. If the bridge receipt is the part you want gone, only the third route removes it. The [fee page](https://ethmixer.app/fees) shows the deduction and the accepted range before you commit.
+Pick the route by what you are willing to trust and what you need to disappear. A bridge trusts code and collateral; an exchange trusts a company and its records; a custodial pool trusts an operator and shows you a quote, a signed address, and a status page. If the bridge receipt is the part you want gone, the exchange and the pool both remove it; the pool is the one that does so without an account. The [fee page](https://ethmixer.app/fees) shows the deduction and the accepted range before you commit.
 
 More in this repository: [how a mix reshapes the trail](README.md) and [Tornado Cash alternatives in 2026](tornado-cash-alternatives-2026.md).
